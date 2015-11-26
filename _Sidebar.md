@@ -7,3 +7,4 @@
     - [Read Functions](https://github.com/Marzogh/SPIFlash/wiki/Read-functions)
     - [Write Functions](https://github.com/Marzogh/SPIFlash/wiki/Write-functions)
     - [Power functions](https://github.com/Marzogh/SPIFlash/wiki/Power-functions)
+*[Download latest version](https://github.com/Marzogh/SPIFlash/archive/master.zip)
