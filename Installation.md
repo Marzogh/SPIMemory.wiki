@@ -1,7 +1,7 @@
 ####Installation
 
 #####Option 1
-- Click on the 'Download zip' button to the right.
+- Click on the '[Download zip](https://github.com/Marzogh/SPIFlash/archive/master.zip)' here.
 - Unzip the archive and rename resulting folder to 'SPIFlash'
 - Move the folder to your libraries folder (~/sketches/libraries)
 
