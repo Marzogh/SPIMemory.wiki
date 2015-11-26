@@ -1,5 +1,3 @@
-### Constructor
-
 ##### Usage
 The constructor is used to call a function from the SPIFlash library. For example, in the code above, to call the `readByte()` function from the SPIFlash library, the line of code would be `flash.readByte(...)`
 
