@@ -6,29 +6,6 @@ This Arduino library is for use with Winbond serial flash memory chips. In its c
 
 - For details of the Winbond Flash chips compatible with this library please refer to the Excel spreadsheet in the Extras folder.
 
-####Compatibility
-#####Arduino IDEs supported
-- IDE v1.5.x
-- IDE v1.6.0-v1.6.5
+####[Compatibility](https://github.com/Marzogh/SPIFlash/wiki/Compatibility)
 
-#####Boards
-
-######Completely supported
-- Arduino Uno
-- Arduino Leonardo
-- Arduino Mega
-- Arduino Due
-- ATTiny85
-
-####Installation
-
-#####Option 1
-- Click on the 'Download zip' button to the right.
-- Unzip the archive and rename resulting folder to 'SPIFlash'
-- Move the folder to your libraries folder (~/sketches/libraries)
-
-#####Option 2
-- Open the Arduino IDE.
-- Go to Sketch > Include Library > Manage libraries.
-- Search for SPIFlash.
-- Install the latest version.
+####[Installation](https://github.com/Marzogh/SPIFlash/wiki/Installation)
