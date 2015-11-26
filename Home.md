@@ -4,6 +4,5 @@
 
 This Arduino library is for use with Winbond serial flash memory chips. In its current form it supports identifying the flash chip and its various features; automatic address allocation and management; reading and writing bytes/chars/ints/longs/floats/Strings from and to various locations; reading and writing pages of bytes; continous reading/writing of data from/to arrays of bytes/chars; sector, block and chip erase; and powering down for low power operation.
 
-####[Compatibility](https://github.com/Marzogh/SPIFlash/wiki/Compatibility)
-
 ####[Installation](https://github.com/Marzogh/SPIFlash/wiki/Installation)
+####[Compatibility](https://github.com/Marzogh/SPIFlash/wiki/Compatibility)
