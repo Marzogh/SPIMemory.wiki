@@ -21,3 +21,9 @@ All addresses in the in the sketch must be obtained via this function or not at 
 Use this function to find the size of a String to use as the argument in getAddress(size). Using size = sizeof(String) will cause the getAddress(size) function to fail.
 
 size = sizeof(variable) can be used for all types of data but String objects.
+<hr>
+##### Suspend/Resume functions
+###### suspendProg()
+Suspends current Block Erase/Sector Erase/Page Program. Does not suspend chipErase(). Page Program, Write Status Register, Erase instructions are not allowed. Erase suspend is only allowed during Block/Sector erase. Program suspend is only allowed during Page/Quad Page Program
+###### resumeProg()
+Resumes previously suspended Block Erase/Sector Erase/Page Program.
