@@ -1,4 +1,6 @@
 #### Primary functions
+##### [Constructor]
+Must be called before void setup().
 ###### begin()
 Must be called at the start in setup(). This function detects the type of chip being used and sets parameters accordingly.
 ###### getMANID()
