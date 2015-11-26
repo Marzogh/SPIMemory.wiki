@@ -1,5 +1,5 @@
 #### Usage
-
+##### [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
 The library is called by declaring the```SPIFLASH flash(csPin)``` constructor where 'flash' can be replaced by a user constructor of choice and 'csPin' is the Chip Select pin for the flash module.
 Make sure to include ```#include<SPI.H>``` when you include ```#include<SPIFlash.h>```.
 Also make sure to include ```flash.begin()``` in ```void setup()```. This enables the library to detect the type of flash chip installed and load the right parameters.
@@ -10,7 +10,6 @@ Also make sure to include ```flash.begin()``` in ```void setup()```. This enable
 
 The functions supported by this library are given below
 <hr>
-##### [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
 ##### Primary commands
 ###### begin()
 Must be called at the start in setup(). This function detects the type of chip being used and sets parameters accordingly.
