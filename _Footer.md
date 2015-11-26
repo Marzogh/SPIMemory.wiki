@@ -1,1 +1,2 @@
-SPIFlash Library for Arduino   ©[Prajwal Bhattaram](http://chipsncode.com)
+SPIFlash Library for Arduino  
+©[Prajwal Bhattaram](http://chipsncode.com)
