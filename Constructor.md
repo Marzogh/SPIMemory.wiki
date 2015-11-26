@@ -5,6 +5,9 @@ Here, the constructor is used to call a function from the SPIFlash library. For 
 
 #### Usage
 The constructor must be called before `void setup()`. The constructor can be any word of your choice.
+##### Advanced usage
+###### Address overflow
+- The library has Address overflow enabled by default - i.e. if the last address read/written from/to,  in any function, is 0xFFFFF then, the next address read/written from/to is 0x00000. This can be disabled by setting the optional last 'overflow' argument in the constructor to false - For eg. call the constructor  ```SPIFlash(csPin, false)```  instead of ```SPIFlash(csPin)```.
 
 ##### Example code
     #include<SPIFlash.h>
