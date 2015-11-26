@@ -1,6 +1,8 @@
-##### Usage
-The constructor is used to call a function from the SPIFlash library. For example, in the code above, to call the `readByte()` function from the SPIFlash library, the line of code would be `flash.readByte(...)`
+A constructor is a special kind of class member function that is executed when an object of that class is instantiated. Constructors are typically used to initialize member variables/functions of the class to appropriate default values, or to allow the user to easily initialize those member variables/functions to whatever values are desired.
 
+Here, the constructor is used to call a function from the SPIFlash library. For example, in the code below, to call the `readByte()` function from the SPIFlash library, the line of code would be `flash.readByte(...)`
+
+##### Usage
 The constructor must be called before `void setup()`. The constructor can be any word of your choice.
 
 ###### Example code
@@ -16,5 +18,6 @@ The constructor must be called before `void setup()`. The constructor can be any
     }
     
     void loop() {
+    flash.readByte(...)  //The constructor 'flash' is used to call the function 'readByte()' from the library
     ...
     }
