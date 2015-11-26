@@ -1,4 +1,4 @@
-### Primary commands
+### Primary functions
 ###### begin()
 Must be called at the start in setup(). This function detects the type of chip being used and sets parameters accordingly.
 ###### getMANID()
