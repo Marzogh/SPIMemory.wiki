@@ -6,19 +6,19 @@ Also make sure to include ```flash.begin()``` in ```void setup()```. This enable
 ***
 The functions supported by this library are given below
 ***
-##### Primary commands
+##### [Primary functions](https://github.com/Marzogh/SPIFlash/wiki/Primary-functions)
 ###### begin()
-Must be called at the start in setup(). This function detects the type of chip being used and sets parameters accordingly.
+***Must*** be called at the start in setup().
 ###### getMANID()
-Returns the Manufacturer ID as a 16-bit value.
+Returns the Manufacturer ID.
 ###### getJEDECID()
-Returns the JEDEC ID as a 32-bit value.
+Returns the JEDEC ID.
 ###### getCapacity()
-Returns the capacity in bytes as a 32-bit value.
+Returns the capacity in bytes.
 ###### getmaxPage()
-Returns the maximum number of pages in the flash memory as a 32-bit value.
+Returns the maximum number of pages in the flash memory.
 ###### getChipName()
-Returns the identifiying number of the chip's name from which the chip's name can be generated. (Refer to the getID() function in examples/Diagnostics/Diagnostics.ino)
+Returns the identifiying number of the chip's name from which the chip's name can be generated. (Refer to the `void ID()` function in [Diagnostics.ino](https://github.com/Marzogh/SPIFlash/blob/master/examples/Diagnostics/Diagnostic_functions.ino) )
 ###### getAddress()
 Gets the next available address for use. Has two variants:
 * Takes the size of the data as an argument and returns a 32-bit address
