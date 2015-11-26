@@ -1,10 +1,7 @@
-<hr>
-###### All read/write commands can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.
-<hr>
-### Write commands
-All write commands take a boolean last argument 'errorCheck'. This argument defaults to TRUE, but when set to FALSE will more than double the writing speed. This however comes at the cost of checking for writing errors. Use with care.
 
-All write commands can take a 32-bit address variable instead of the 16-bit page number & 8-bit offset variables
+### Write commands
+> All read/write commands can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.
+
 ###### writeByte(page, offset, data)
 Writes a byte of data to a specific location on a page. Takes the page number (0-maxPage), offset of data byte within page (0-255) and one byte of data as arguments.
 ###### writeChar(page_number, offset, data)
@@ -30,3 +27,7 @@ Writes _any type of variable/struct_ (any sized value) from a specific location 
 Writes an array of bytes starting from a specific location in a page. Takes the page number (0-maxPage), offset of data byte within page (0-255), a data_buffer - i.e. an array of bytes to be written to the flash memory - and size of the array as arguments. ```uint8_t data_buffer[n];``` The data buffer **must** be an array of 'n' **bytes**. The number of bytes - 'n' - is determined by the amount of RAM available on the Arduino board.
 ###### writeCharArray(page_number, offset, *data_buffer, bufferSize)
 Writes an array of chars starting from a specific location in a page. Takes the page number (0-maxPage), offset of data byte within page (0-255), a data_buffer - i.e. an array of chars to be written to the flash memory - and size of the array as arguments. ```char data_buffer[n];``` The data buffer **must** be an array of 'n' **chars**. The number of chars - 'n' - is determined by the amount of RAM available on the Arduino board.
+##### Advanced usage
+###### Error checking
+All write functions have Error checking turned on by default - i.e. every byte written to the flash memory will be checked against the data stored on the Arduino. Users who require greater write speeds (More than 2X of normal speed) can disable this function by setting an optional last 'errorCheck' (boolean) argument in any write function to `FALSE` - For eg. call the function ```writePage(page_number, *data_buffer, false)``` instead of ```writePage(page_number, *data_buffer)```.  
+> <sup>___Disabling Errorcheck comes at the cost of checking for writing errors. Use with care.___</sup>
