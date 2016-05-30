@@ -8,5 +8,5 @@
       - [Continuous Read Functions](https://github.com/Marzogh/SPIFlash/wiki/Continuous-Read-functions)
     - [Write Functions](https://github.com/Marzogh/SPIFlash/wiki/Write-functions)
       - [Continuous Write Functions](https://github.com/Marzogh/SPIFlash/wiki/Continuous-Write-functions)
-    - [Power functions](https://github.com/Marzogh/SPIFlash/wiki/Power-functions)
+    - [Power Functions](https://github.com/Marzogh/SPIFlash/wiki/Power-functions)
 * [Download latest version](https://github.com/Marzogh/SPIFlash/archive/master.zip)
