@@ -1,6 +1,6 @@
 
-### Write commands
-<hr> All read/write commands can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.<hr>
+### Write functions
+<hr> All write functions can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.<hr>
 
 ###### writeByte(page, offset, data)
 Writes a byte of data to a specific location on a page. Takes the page number (0-maxPage), offset of data byte within page (0-255) and one byte of data as arguments.
