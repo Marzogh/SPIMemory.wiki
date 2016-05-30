@@ -5,6 +5,7 @@
     - [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
     - [Primary Functions](https://github.com/Marzogh/SPIFlash/wiki/Primary-functions)
     - [Read Functions](https://github.com/Marzogh/SPIFlash/wiki/Read-functions)
+    - [Continuous Read Functions](https://github.com/Marzogh/SPIFlash/wiki/Continuous-Read-functions)
     - [Write Functions](https://github.com/Marzogh/SPIFlash/wiki/Write-functions)
     - [Power functions](https://github.com/Marzogh/SPIFlash/wiki/Power-functions)
 * [Download latest version](https://github.com/Marzogh/SPIFlash/archive/master.zip)
