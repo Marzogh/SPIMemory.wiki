@@ -1,5 +1,5 @@
-#### Continuous write commands
-<hr> All read/write commands can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.<hr>
+#### Continuous write functions
+<hr> All write functions can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.<hr>
 ###### writeByteArray(page_number, offset, *data_buffer, bufferSize)
 Writes an array of bytes starting from a specific location in a page. Takes the page number (0-maxPage), offset of data byte within page (0-255), a data_buffer - i.e. an array of bytes to be written to the flash memory - and size of the array as arguments. ```uint8_t data_buffer[n];``` The data buffer **must** be an array of 'n' **bytes**. The number of bytes - 'n' - is determined by the amount of RAM available on the Arduino board.
 ###### writeCharArray(page_number, offset, *data_buffer, bufferSize)
