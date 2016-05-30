@@ -1,7 +1,7 @@
 <hr>
 ###### All read/write commands can take a 32-bit address variable in the place of the 16-bit page number & 8-bit offset variables.
 <hr>
-#### Continuous read commands
+#### Continuous Read functions
 All read commands take a last boolean argument 'fastRead'. This argument defaults to FALSE, but when set to TRUE carries out the Fast Read instruction so data can be read at up to the memory's maximum frequency.
 
 All read commands can take a 32-bit address variable instead of the 16-bit page number & 8-bit offset variables
