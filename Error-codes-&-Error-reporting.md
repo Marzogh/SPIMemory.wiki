@@ -31,3 +31,5 @@ The error code returned can be interpreted as given below:
 * **0xFF**    -    Unknown error. Please raise an issue [here](http://www.github.com/Marzogh/SPIFlash/issues) with the details of what your were doing when this error occurred
 
 ### Verbose error reporting can also be obtained by uncommenting the `#define RUNDIAGNOSTIC` line in SPIFlash.cpp and loading and running the Diagnostics.ino example.
+
+Note: Verbosity is dependent on the type of MCU on your board and increases when MCUs have more resources to spare.
