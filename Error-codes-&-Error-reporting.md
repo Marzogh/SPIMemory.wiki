@@ -1,4 +1,3 @@
-# Error codes & Error reporting
 ### Calling the `error()` function (v2.4.0 onwards) will return the error code causing your code to lock up (if a defined error has occurred). If no error has occurred, the function will return 0.
 
 This enables a user to insert error checks as required :
