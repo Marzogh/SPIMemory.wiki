@@ -1,4 +1,10 @@
-### Calling the `error()` function (v2.4.0 onwards) will return the error code causing your code to lock up (if a defined error has occurred). If no error has occurred, the function will return 0.
+### Using the example code:
+Verbose error reporting can also be obtained by uncommenting the `#define RUNDIAGNOSTIC` line in SPIFlash.cpp and loading and running the Diagnostics.ino example.
+
+_Note: Verbosity is dependent on the type of MCU on your board and increases when MCUs have more resources to spare._
+
+### In user code:
+Calling the `error()` function (v2.4.0 onwards) will return the error code causing your code to lock up (if a defined error has occurred). If no error has occurred, the function will return 0.
 
 This enables a user to insert error checks as required :
 ```
@@ -9,7 +15,7 @@ SPIFlash flash;
 
 void setup() {
     flash.begin();
-    if (errorcode()) {
+    if (flash.error()) {
         /*Insert troubleshooting code of choice*/
      }
 }
@@ -29,7 +35,3 @@ The error code returned can be interpreted as given below:
 * **0x06**    -    Unable to Enable Writing to chip. Please make sure the HOLD & WRITEPROTECT pins are connected properly to VCC & GND respectively. If you are still facing issues, please raise an issue [here](http://www.github.com/Marzogh/SPIFlash/issues) with the details of what your were doing when this error occurred
 * **0x07**    -    This sector already contains data. Please make sure the sectors being written to are erased. If you are still facing issues, please raise an issue [here](http://www.github.com/Marzogh/SPIFlash/issues) with the details of what your were doing when this error occurred.
 * **0xFF**    -    Unknown error. Please raise an issue [here](http://www.github.com/Marzogh/SPIFlash/issues) with the details of what your were doing when this error occurred
-
-### Verbose error reporting can also be obtained by uncommenting the `#define RUNDIAGNOSTIC` line in SPIFlash.cpp and loading and running the Diagnostics.ino example.
-
-Note: Verbosity is dependent on the type of MCU on your board and increases when MCUs have more resources to spare.
