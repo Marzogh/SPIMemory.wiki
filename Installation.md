@@ -1,12 +1,12 @@
-####Installation
+### Installation
 
-#####Option 1
+#### Option 1
 - Open the Arduino IDE.
 - Go to Sketch > Include Library > Manage libraries.
 - Search for SPIFlash.
 - Install the latest version.
 
-#####Option 2
+#### Option 2
 - Click on the '[Download zip](https://github.com/Marzogh/SPIFlash/archive/master.zip)' here.
 - Unzip the archive and rename resulting folder to 'SPIFlash'
 - Move the folder to your libraries folder (~/sketches/libraries)
