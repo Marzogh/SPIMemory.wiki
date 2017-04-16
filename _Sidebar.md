@@ -9,5 +9,5 @@
     - [Write Functions](https://github.com/Marzogh/SPIFlash/wiki/Write-functions)
       - [Continuous Write Functions](https://github.com/Marzogh/SPIFlash/wiki/Continuous-Write-functions)
     - [Power Functions](https://github.com/Marzogh/SPIFlash/wiki/Power-functions)
-  - [Error codes & Error reporting] (https://github.com/Marzogh/SPIFlash/wiki/Error-codes-&-Error-reporting)
+  - [Error codes & Error reporting](https://github.com/Marzogh/SPIFlash/wiki/Error-codes-&-Error-reporting)
 * [Download latest version](https://github.com/Marzogh/SPIFlash/archive/master.zip)
