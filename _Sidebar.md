@@ -3,6 +3,7 @@
   - [Compatibility](https://github.com/Marzogh/SPIFlash/wiki/Compatibility)
   - [Usage](https://github.com/Marzogh/SPIFlash/wiki/Usage)
     - [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
+    - [begin()](https://github.com/Marzogh/SPIFlash/wiki/begin())
     - [Primary Functions](https://github.com/Marzogh/SPIFlash/wiki/Primary-functions)
     - [Read Functions](https://github.com/Marzogh/SPIFlash/wiki/Read-functions)
       - [Continuous Read Functions](https://github.com/Marzogh/SPIFlash/wiki/Continuous-Read-functions)
