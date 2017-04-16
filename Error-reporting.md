@@ -1,5 +1,5 @@
-### Using the example code:
-Verbose error reporting can also be obtained by uncommenting the `#define RUNDIAGNOSTIC` line in SPIFlash.h and loading and running the Diagnostics.ino example.
+### Using the built in Diagnostics code:
+Verbose error reporting can be obtained by uncommenting the `#define RUNDIAGNOSTIC` line in SPIFlash.h and loading and running the Diagnostics.ino example.
 
 _Note: Verbosity is dependent on the type of MCU on your board and increases when MCUs have more resources to spare._
 
