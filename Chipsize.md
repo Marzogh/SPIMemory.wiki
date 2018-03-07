@@ -5,7 +5,7 @@
 - _chipSize is an optional argument used in [begin()](https://github.com/Marzogh/SPIFlash/wiki/Library-instantiation-functions)
 
 ##### Usage
-- If using a flash chip that is officially supported by the library this argument can be ignored and the library will [calculate the capacity](https://github.com/Marzogh/SPIFlash/wiki/getCapacity) of the chip.
+- If using a flash chip that is officially supported by the library this argument can be ignored and the library will [calculate the capacity](https://github.com/Marzogh/SPIFlash/wiki/Chip-ID-Functions) of the chip.
 
   For example, if we were using an supported flash chip (the W25Q80BV for instance), our begin() function would look like this:
   ```
