@@ -1,14 +1,25 @@
-#### Usage
+### Usage
 ##### [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
-The library is called by declaring the```SPIFLASH flash(csPin)``` constructor where 'flash' can be replaced by a user constructor of choice and 'csPin' is the Chip Select pin for the flash module.
-Make sure to include ```#include<SPI.H>``` when you include ```#include<SPIFlash.h>```.
-Also make sure to include ```flash.begin()``` in ```void setup()```. This enables the library to detect the type of flash chip installed and load the right parameters.
+
+- The library is called by declaring the```SPIFlash flash(csPin*)``` constructor where 'flash' can be replaced by a user constructor of choice and 'csPin' is the Chip Select pin for the flash module.
+
+    <sub>* Optional. Do not include csPin if using the default slave select pin for your board.</sub>
+- Every version of the library >= v3.0.0 supports the ability to use any of multiple SPI interfaces (if your micro-controller supports them). Switching to use another SPI interface is done by calling ```SPIFlash flash(csPin, &SPI1);``` (or &SPI2 and so on), instead of ```SPIFlash flash(csPin)```.
+
+    <sub>* NOTE: This is currently only supported on the SAMD and STM32 architectures.</sub>
+- Also make sure to include ```flash.begin(CHIPSIZE*)``` in ```void setup()```. This enables the library to detect the type of flash chip installed and load the right parameters.
+
+    <sub>* Optional</sub>
 ***
 The functions supported by this library are given below
 ***
-##### [Primary functions](https://github.com/Marzogh/SPIFlash/wiki/Primary-functions)
-###### begin()
+##### [Library instantiation functions](https://github.com/Marzogh/SPIFlash/wiki/Library-instantiation-functions)
+###### `begin()`
 ***Must*** be called at the start in setup().
+###### `setClock()`
+Allows user to set SPI clock speed
+
+##### [Chip ID functions](https://github.com/Marzogh/SPIFlash/wiki/Chip-ID-functions)
 ###### getMANID()
 Returns the Manufacturer ID.
 ###### getJEDECID()
