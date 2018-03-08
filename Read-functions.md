@@ -31,7 +31,7 @@
 
 **This is useful only when reading very large amounts of data from the flash memory.**
 
-**If used for small arrays or individual variables  will slows down the read function.**
+**If used for small arrays or individual variables  will slow down the read function.**
 
 <hr>
 
@@ -54,24 +54,24 @@ Reads a _char_ (signed 8 bit value) from a specific address and returns it. Take
 Reads a _word_ (unsigned 16 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument.
 
 ### `readShort(address, fastRead)`
-Reads a _short_ (signed 16 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument
+Reads a _short_ (signed 16 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument.
 
 ### `readULong(address, fastRead)`
-Reads an _unsigned long_ (unsigned 32 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument
+Reads an _unsigned long_ (unsigned 32 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument.
 
 ### `readLong(address, fastRead)`
-Reads a _long_ (signed 32 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument
+Reads a _long_ (signed 32 bit value) from a specific address and returns it. Takes the address where the data was previously written as an argument.
 
 ### `readFloat(address, fastRead)`
-Reads a _float_ (decimal value) from a specific address and returns it. Takes the address where the data was previously written as an argument
+Reads a _float_ (decimal value) from a specific address and returns it. Takes the address where the data was previously written as an argument.
 
 ### `readStr(address, outputStr, fastRead)`
 Reads a _string_ (String Object) from a specific address to an outputStr variable. Takes the address where the data was previously written and a String object to save the data to, as arguments.
 
 ### `readByteArray(address, *data_buffer, bufferSize, fastRead)`
-Reads an array of bytes starting from a specific address. Takes the address and a data_buffer - i.e. an array of bytes to be read from the flash memory - and size of the array as arguments. ```uint8_t data_buffer[n];``` The data buffer **must** be an array of n **bytes**. 'n' is limited by the amount of free RAM available on the microcontroller.
+Reads an array of bytes (unsigned 8-bit values) starting from a specific address. Takes the address and a data_buffer - i.e. an array of bytes to be read from the flash memory - and size of the array as arguments. ```uint8_t data_buffer[n];``` The data buffer **must** be an array of n **bytes**. 'n' is limited by the amount of free RAM available on the microcontroller.
 
 ### `readCharArray(address, *data_buffer, bufferSize, fastRead)`
-Reads an array of chars starting from a specific address. Takes the address and a data_buffer - i.e. an array of chars to be read from the flash memory - and size of the array as arguments. ```char data_buffer[n];``` The data buffer **must** be an array of n **chars**. 'n' is limited by the amount of free RAM available on the Arduino board.
+Reads an array of chars (signed 8-bit values) starting from a specific address. Takes the address and a data_buffer - i.e. an array of chars to be read from the flash memory - and size of the array as arguments. ```char data_buffer[n];``` The data buffer **must** be an array of n **chars**. 'n' is limited by the amount of free RAM available on the Arduino board.
 
 <hr>
