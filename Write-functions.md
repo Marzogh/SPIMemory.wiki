@@ -2,7 +2,7 @@
 # Write functions
 
 #### Note on `errorCheck`
-- All write commands take a last boolean argument 'errorCheck'. This argument defaults to TRUE, and does not need to be specified when calling a function.
+- All write commands take a last boolean argument 'errorCheck'. This argument defaults to `TRUE`, and does not need to be specified when calling a function.
 
   For example:
   ```
@@ -16,19 +16,19 @@
   ```
   yields the same results.
 
-- However, when this argument is set to FALSE, it does not check to see that the data has been properly written. This will speed up the writing process enormously at the risk of data corruption not being caught
+- However, when this argument is set to `NOERRCHK`, it does not check to see that the data has been properly written. This will speed up the writing process enormously at the risk of data corruption not being caught
 
   ```
   //Calling
 
-  flash.writeByteArray(addressToWriteTo, bufferToWriteFrom, bufferSize, FALSE);
+  flash.writeByteArray(addressToWriteTo, bufferToWriteFrom, bufferSize, NOERRCHK);
 
   //instead of
 
   flash.writeByteArray(addressToWriteTo, bufferToWriteFrom, bufferSize);
   ```
 
-  will result in faster write speeds for very the data array, but there will be no guarantee of no errors in the process.
+  will result in faster write speeds for the data array, but, any errors that occur will not be caught by the library.
 
 **This is useful only when speed is more important than catching erroneous writes.**
 
