@@ -7,11 +7,11 @@
   For further details refer to [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
 
 <hr>
+
 ## [Library instantiation functions](https://github.com/Marzogh/SPIFlash/wiki/Library-instantiation-functions)
+
 - #### `begin()`
-**Must** be called in `void setup()` before anyother calls are made to the library.
 - #### `setClock()`
-Allows user to set SPI clock speed
 <hr>
 
 ## [Chip ID functions](https://github.com/Marzogh/SPIFlash/wiki/Chip-ID-functions)
