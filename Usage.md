@@ -2,10 +2,6 @@
 ## [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
 - The constructor is used to instantiate an instance of the library in the user code.
 
-- It is called before `void setup()`.
-
-  For further details refer to [Constructor](https://github.com/Marzogh/SPIFlash/wiki/Constructor)
-
 <hr>
 
 ## [Library instantiation functions](https://github.com/Marzogh/SPIFlash/wiki/Library-instantiation-functions)
