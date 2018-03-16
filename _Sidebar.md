@@ -12,6 +12,6 @@
     - [Power Functions](https://github.com/Marzogh/SPIFlash/wiki/Power-functions)
     - [Other functions](https://github.com/Marzogh/SPIFlash/wiki/Other-functions)
     - [Diagnostics & Error Reporting functions](https://github.com/Marzogh/SPIFlash/wiki/Diagnostics-and-Error-reporting)
-      - [Error codes explained](https://github.com/Marzogh/SPIFlash/wiki/Understanding-error-codes)
+      - [Error codes explained](https://github.com/Marzogh/SPIFlash/wiki//Error-codes)
   - [Important notes on Library Usage](https://github.com/Marzogh/SPIFlash/wiki/Important-notes-on-Library-Usage)
 * [Download latest version here](https://github.com/Marzogh/SPIFlash/releases/latest)
