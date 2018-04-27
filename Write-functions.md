@@ -43,28 +43,28 @@ Writes _any type of variable / struct_ (any sized value) to a specific address. 
 <hr>
 
 ## Data type-specific functions
-### `writeByte(address, errorCheck)`
+### `writeByte(address, data, errorCheck)`
 Writes a _byte_ (unsigned 8 bit value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeChar(address, errorCheck)`
+### `writeChar(address, data, errorCheck)`
 Writes a _char_ (signed 8 bit value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeWord(address, errorCheck)`
+### `writeWord(address, data, errorCheck)`
 Writes a _word_ (unsigned 16 bit value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeShort(address, errorCheck)`
+### `writeShort(address, data, errorCheck)`
 Writes a _short_ (signed 16 bit value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeULong(address, errorCheck)`
+### `writeULong(address, data, errorCheck)`
 Writes an _unsigned long_ (unsigned 32 bit value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeLong(address, errorCheck)`
+### `writeLong(address, data, errorCheck)`
 Writes a _long_ (signed 32 bit value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeFloat(address, errorCheck)`
+### `writeFloat(address, data, errorCheck)`
 Writes a _float_ (decimal value) to a specific address. Takes the address where the data is to be written to, as an argument. It returns a boolean value to indicate a successful/unsuccessful write.
 
-### `writeStr(address, outputStr, errorCheck)`
+### `writeStr(address, *data, errorCheck)`
 Writes a _string_ (String Object) to a specific address to an outputStr variable. Takes the address where the data is to be written to, and a String object to save the data to, as arguments. It returns a boolean value to indicate a successful/unsuccessful write.
 
 ### `writeByteArray(address, *data_buffer, bufferSize, errorCheck)`
