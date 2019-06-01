@@ -13,17 +13,30 @@ These functions prime the library for further use and should be called as requir
 ### `setClock(clockSpeed)`
 - This is an optional function and is used to set the SPI clock speed for all further comms using the library.
 
-- If required, this function ***must*** be called straight after begin().
-- This function takes a 32-bit value (in Hertz) as replacement for the default maximum clock speed (104MHz for Winbond NOR flash) thereby initiating future SPI transactions with the user-defined clock speed.
+- Starting v3.4.0, if required, ***must*** be called right before begin().
+- If `SPI_HAS_TRANSACTION` is defined, this function takes a 32-bit number (in Hertz) as replacement for the default maximum clock speed (104MHz for Winbond NOR flash) thereby initiating future SPI transactions with the user-defined clock speed.
+- If `SPI_HAS_TRANSACTION` is not defined, it takes `SPI_CLOCK_DIVx`. In either case sets the clock speed for SPI. 
 
   ***Use with care.***
 
-  For example, if the flash memory chip requires the SPI clock to run at 20MHz the following call is made to this function:
+  For example:
+
+   A. If the flash memory chip requires the SPI clock to run at 20MHz, and the µC has SPI Transactions support, the following call is made to this function:
 
   ```
   void setup() {
-    flash.begin();
     flash.setClock(20000000);
+    flash.begin();
+    ...
+  }
+  ```
+
+   B. If the flash memory chip requires the SPI clock to run at ¼ of the SPI clock of the µC, and the µC ***does not have*** SPI Transactions support, the following call is made to this function:
+
+  ```
+  void setup() {
+    flash.setClock(SPI_CLOCK_DIV4);
+    flash.begin();
     ...
   }
   ```
