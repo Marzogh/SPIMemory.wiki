@@ -15,12 +15,12 @@
   ```
   yields the same results.
 
-- However, when this argument is set to TRUE, it carries out the Fast Read instruction so data can be read at up to the memory's maximum frequency.
+- However, when this argument is set to ENFASTREAD, it carries out the Fast Read instruction so data can be read at up to the memory's maximum frequency.
 
   ```
   //Calling
 
-  flash.readByteArray(addressToReadFrom, bufferToReadTo, bufferSize, TRUE);
+  flash.readByteArray(addressToReadFrom, bufferToReadTo, bufferSize, ENFASTREAD);
 
   //instead of
 
